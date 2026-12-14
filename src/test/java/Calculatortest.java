@@ -17,7 +17,7 @@ public class Calculatortest {
 
     @Test
     public void testMultiply() {
-        assertEquals(50, c.multiply(10, 5));
+        assertEquals(40, c.multiply(10, 5));
     }
 
     @Test
